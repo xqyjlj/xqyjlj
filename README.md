@@ -69,18 +69,18 @@
       <a href="https://github.com/9cats">9cats</a>
     </td>
     <td align="center">
-      <a href="https://github.com/firespeed79">
-        <img src="https://avatars2.githubusercontent.com/u/4322731" width="100px;" alt="firespeed79"/>
-      </a>
-      <br />
-      <a href="https://github.com/firespeed79">firespeed79</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/wdfk-prog">
         <img src="https://avatars2.githubusercontent.com/u/66928464" width="100px;" alt="wdfk-prog"/>
       </a>
       <br />
       <a href="https://github.com/wdfk-prog">wdfk-prog</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/firespeed79">
+        <img src="https://avatars2.githubusercontent.com/u/4322731" width="100px;" alt="firespeed79"/>
+      </a>
+      <br />
+      <a href="https://github.com/firespeed79">firespeed79</a>
     </td>
   </tr>
   <tr>
@@ -150,6 +150,13 @@
       <a href="https://github.com/wuming-zi">wumingzi</a>
     </td>
     <td align="center">
+      <a href="https://github.com/CoderEndING">
+        <img src="https://avatars2.githubusercontent.com/u/171105982" width="100px;" alt="CoderEndING"/>
+      </a>
+      <br />
+      <a href="https://github.com/CoderEndING">CoderEndING</a>
+    </td>
+    <td align="center">
       <a href="https://github.com/jwliu2016">
         <img src="https://avatars2.githubusercontent.com/u/17761680" width="100px;" alt="jwliu2016"/>
       </a>
@@ -176,13 +183,6 @@
       </a>
       <br />
       <a href="https://github.com/eclipsesw">shiwei</a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/CoderEndING">
-        <img src="https://avatars2.githubusercontent.com/u/171105982" width="100px;" alt="CoderEndING"/>
-      </a>
-      <br />
-      <a href="https://github.com/CoderEndING">CoderEndING</a>
     </td>
   </tr>
 </table>
