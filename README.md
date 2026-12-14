@@ -143,18 +143,18 @@
       <a href="https://github.com/arrio464">arrio</a>
     </td>
     <td align="center">
-      <a href="https://github.com/wuming-zi">
-        <img src="https://avatars2.githubusercontent.com/u/62127946" width="100px;" alt="wuming-zi"/>
-      </a>
-      <br />
-      <a href="https://github.com/wuming-zi">wumingzi</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/CoderEndING">
         <img src="https://avatars2.githubusercontent.com/u/171105982" width="100px;" alt="CoderEndING"/>
       </a>
       <br />
       <a href="https://github.com/CoderEndING">CoderEndING</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/wuming-zi">
+        <img src="https://avatars2.githubusercontent.com/u/62127946" width="100px;" alt="wuming-zi"/>
+      </a>
+      <br />
+      <a href="https://github.com/wuming-zi">wumingzi</a>
     </td>
     <td align="center">
       <a href="https://github.com/jwliu2016">
